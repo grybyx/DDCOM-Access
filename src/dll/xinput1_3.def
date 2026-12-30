@@ -1,0 +1,13 @@
+LIBRARY xinput1_3.dll
+EXPORTS
+XInputGetState=_Proxy_XInputGetState@8 @2
+XInputSetState=_Proxy_XInputSetState@8 @3
+XInputGetCapabilities=_Proxy_XInputGetCapabilities@12 @4
+XInputEnable=_Proxy_XInputEnable@4 @5
+XInputGetDSoundAudioDeviceGuids=_Proxy_XInputGetDSoundAudioDeviceGuids@12 @6
+XInputGetBatteryInformation=_Proxy_XInputGetBatteryInformation@12 @7
+XInputGetKeystroke=_Proxy_XInputGetKeystroke@12 @8
+XInputGetStateEx=_Proxy_XInputGetStateEx@8 @100 NONAME
+XInputWaitForGuideButton=_Proxy_XInput101@12 @101 NONAME
+XInputCancelGuideButtonWait=_Proxy_XInput102@4 @102 NONAME
+XInputPowerOffController=_Proxy_XInput103@4 @103 NONAME

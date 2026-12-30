@@ -1,0 +1,9 @@
+out/
+pkg/
+dist/
+thirdparty/
+*.o
+*.obj
+*.zip
+*.dll
+*.exe
